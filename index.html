@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Student Grade Manager</h1>
+        
+        <div class="input-section">
+            <div class="form-group">
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" placeholder="Enter student name">
+            </div>
+            <div class="form-group">
+                <label for="studentGrade">Grade:</label>
+                <input type="number" id="studentGrade" placeholder="Enter grade (0-100)" min="0" max="100">
+            </div>
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3>Average Grade</h3>
+                <p id="averageGrade" class="stat-value">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Median Grade</h3>
+                <p id="medianGrade" class="stat-value">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Highest Grade</h3>
+                <p id="highestGrade" class="stat-value">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Lowest Grade</h3>
+                <p id="lowestGrade" class="stat-value">-</p>
+            </div>
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents" class="stat-value">0</p>
+            </div>
+        </div>
+
+        <div class="distribution-section">
+            <h2>Grade Distribution</h2>
+            <div id="distribution" class="distribution-container">
+                <p class="empty-message">No data</p>
+            </div>
+        </div>
+
+        <div class="students-section">
+            <h2>All Students</h2>
+            <div id="studentsList" class="students-list">
+                <p class="empty-message">No students added yet</p>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="export-btn" onclick="exportAsCSV()">📥 Export as CSV</button>
+            <button class="clear-btn" onclick="clearAll()">🗑️ Clear All</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
